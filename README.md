@@ -15,3 +15,7 @@
 **Total:** 5 entregas y 12 recursos enlazados.
 
 Cada actividad incluye sus documentos y evidencias. Los archivos HTML se pueden descargar y abrir en un navegador.
+
+## Evaluaciones de los compañeros
+
+[Consultar las cuatro fichas de evaluación](Evaluaciones%20de%20los%20compa%C3%B1eros/ENTREGA.md).
