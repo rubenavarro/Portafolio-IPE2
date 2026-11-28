@@ -1,19 +1,25 @@
 # Producto Mínimo Viable de Ciberseguridad
 
-Fecha de entrega: 12/11/2026
+**Fecha de entrega:** 12/11/2026
 
-Archivos pendientes de subir:
-- Auditoriaks_informe_tecnico(1).pdf
-- Hotelito_presentacion_paleta_Auditoriaks(1).pptx
-- Juego_Hotelito_repaso(1).html
-- Hotelito protegido_ seis pasos de seguridad.png
-- antesvsdespues.png
+## Documentos y recursos interactivos
 
-<img width="1024" height="1536" alt="Hotelito protegido_ seis pasos de seguridad" src="https://github.com/user-attachments/assets/1c5dc236-abca-49c6-b4c5-590f18c8a0f9" />
-[Auditoriaks_informe_tecnico.pdf](https://github.com/user-attachments/files/35547154/Auditoriaks_informe_tecnico.pdf)
+| Material | Acceso |
+| --- | --- |
+| Informe técnico | [PDF](https://github.com/user-attachments/files/35547154/Auditoriaks_informe_tecnico.pdf) |
+| Presentación Hotelito protegido | [PowerPoint](https://github.com/user-attachments/files/35547156/Hotelito_presentacion_paleta_Auditoriaks.pptx) |
+| Juego de repaso | [HTML](https://github.com/user-attachments/files/35547155/Juego_Hotelito_repaso.html) |
 
-[Hotelito_presentacion_paleta_Auditoriaks.pptx](https://github.com/user-attachments/files/35547156/Hotelito_presentacion_paleta_Auditoriaks.pptx)
+## Evidencias visuales
 
-[Juego_Hotelito_repaso.html](https://github.com/user-attachments/files/35547155/Juego_Hotelito_repaso.html)
+### Hotelito protegido: seis pasos de seguridad
 
-<img width="1672" height="941" alt="antesvsdespues" src="https://github.com/user-attachments/assets/186c097a-368e-44ed-9ac8-b47ff0ebf5be" />
+[Ver imagen original](https://github.com/user-attachments/assets/1c5dc236-abca-49c6-b4c5-590f18c8a0f9)
+
+<img width="480" alt="Hotelito protegido: seis pasos de seguridad" src="https://github.com/user-attachments/assets/1c5dc236-abca-49c6-b4c5-590f18c8a0f9" />
+
+### Antes y después
+
+[Ver imagen original](https://github.com/user-attachments/assets/186c097a-368e-44ed-9ac8-b47ff0ebf5be)
+
+<img width="800" alt="Comparativa antes y después" src="https://github.com/user-attachments/assets/186c097a-368e-44ed-9ac8-b47ff0ebf5be" />
